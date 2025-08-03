@@ -1,0 +1,45 @@
+
+
+.header{
+    display: flex;
+    gap: 2px;
+    justify-content: space-around;
+    margin: 12px;
+    padding: 12px;
+    background-color: aqua;
+
+}
+ul{
+    background-color: rgb(2, 83, 56);
+    
+}
+.nav-link{
+    color: antiquewhite;
+}
+.image img{
+    width: 400px;
+    height: 400px;
+    border-radius: 24px;
+}
+.infor{
+    color: rgb(2, 83, 56);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 27px;
+
+}
+.about{
+    display: flex;
+    justify-content: space-around;
+    margin: 12px;
+}
+.con{
+    padding: 120px;
+}
+.about .infor{
+    padding: 24px;
+    margin: 120px;
+    
+}
+.coin ul{
+    background-color: rgb(251, 251, 252);
+}
